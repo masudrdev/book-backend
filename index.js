@@ -30,6 +30,17 @@ async function run() {
     const db = client.db("book-managment-system");
     const bookcollection = db.collection('books')
 // add book 
+       app.get('/', async (req,res)=>{
+    
+        try {
+            res.send("welcome to dashbord")
+        } catch (error) {
+            res.status(403).json({
+                error: error.message
+            })
+        }
+    })
+    
     app.post('/books', async (req,res)=>{
     
         try {
