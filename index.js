@@ -1,6 +1,7 @@
 const express = require('express')
+const connectDB = require('./config/db');
 const app = express()
-require('dotenv').config()
+dotenv.config();
 const { MongoClient, ServerApiVersion, ObjectId } = require('mongodb');
 const port = 3000
 const cors = require('cors')
